@@ -1,0 +1,135 @@
+import Link from 'next/link'
+
+import ArticleLayout from '@/components/ArticleLayout'
+import MapLink from '@/components/MapLink'
+import AccommodationTable from '@/components/AccommodationTable'
+import ExternalLink from '@/components/ExternalLink'
+import ImageGallery from '@/components/ImageGallery'
+import Summary from '@/components/Summary'
+
+export const meta = {
+  author: 'Jethro Williams',
+  date: '2026-12-12T15:35:00+01:00',
+  title: 'Si Racha for Digital Nomads',
+  description: 'TODO',
+  keywords: ['Sri Racha','Thailand'],
+}
+
+export const imagePath = '/images/articles/si-racha-for-digital-nomads'
+
+export default (props) => <ArticleLayout meta={meta} {...props} />
+
+TODO
+
+TODO: Add images
+
+## Why did I come to Si Racha?
+
+TODO
+
+### Was coming to Si Racha a good decision?
+
+TODO
+
+## Getting in and out of Si Racha
+
+TODO
+
+## How affordable is Si Racha?
+
+TODO
+
+## How is the Internet in Si Racha?
+
+TODO
+
+## Is it easy to get by with English in Si Racha?
+
+TODO
+
+## Is Si Racha safe?
+
+TODO
+
+## Who is Si Racha suitable for?
+
+TODO
+
+## Things I don't like about Si Racha
+
+TODO: Omit this?
+
+## Drinking in Si Racha
+
+TODO
+
+## Running in Si Racha
+
+TODO
+
+TODO: Add images
+
+## Being vegan in Si Racha
+
+TODO
+
+TODO: Add images
+
+## Staying in Si Racha
+
+TODO
+
+## Where I stayed
+
+### Classic Kameo Hotel & Services Apartments
+
+<MapLink name='4/3, 4/4 Surasak 2 Road' url='https://maps.app.goo.gl/XRsPZhTQTHKvK2au8' />
+
+export const classicKameoStays = [
+  {
+    dates: {
+      checkIn: '2026-11-19',
+      checkOut: '2026-12-10',
+    },
+    platform: {
+      name: 'booking.com',
+      url: 'https://www.booking.com/hotel/th/karavel-house-and-serviced-apartments-sriracha.html',
+    },
+    roomType: 'Studio with Balcony',
+    price: {
+      currencyPrefix: null,
+      currencySuffix: 'THB',
+      sections: {
+        Room: 28065.42,
+        '7% VAT': 1964.58,
+        'booking.com pays': -3367.85,
+      },
+    },
+  },
+]
+
+<AccommodationTable stays={classicKameoStays} />
+
+TODO
+
+TODO: Add images
+
+## Summary of Si Racha
+
+export const summaryPoints = {
+  positive: [
+    'TODO',
+  ],
+  neutral: [
+    'TODO',
+  ],
+  negative: [
+    'TODO',
+  ]
+}
+
+<Summary summaryPoints={summaryPoints} />
+
+## Do I want to come back again?
+
+TODO
