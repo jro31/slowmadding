@@ -82,6 +82,14 @@ export const thailandData = {
       },
     },
   ],
+  [places[countries.thailand].hatYai]: [
+    {
+      [dates]: {
+        [arrival]: '2026-12-24',
+        [departure]: '2027-01-07',
+      },
+    },
+  ],
   [places[countries.thailand].huahin]: [
     {
       [dates]: {

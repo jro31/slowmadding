@@ -209,6 +209,7 @@ export const places = {
     buriram: 'Buriram',
     chiangMai: 'Chiang Mai',
     chiangRai: 'Chiang Rai',
+    hatYai: 'Hat Yai',
     huahin: 'Huahin',
     kanchanaburi: 'Kanchanaburi',
     khonKaen: 'Khon Kaen',
